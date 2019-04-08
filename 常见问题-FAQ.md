@@ -4,7 +4,7 @@
 1. 点击位置不对，差一点点
     > 检查是否是默认布局，分辨率是否是2:1，确认当前不是全屏或最大化。
 1. 蓝叠4设置里，分辨率改不了2:1
-    > 直接注册表HKEY_LOCAL_MACHINE\SOFTWARE\BlueStacks\Guests\Android\FrameBuffer\0下的GuestHeight、GuestWidth的值，分别改成十进制的540、1080即可。
+    > 直接改注册表HKEY_LOCAL_MACHINE\SOFTWARE\BlueStacks\Guests\Android\FrameBuffer\0下的GuestHeight、GuestWidth的值，分别改成十进制的540、1080即可。
 1. 为什么启动脚本时，有多余的票也不跑每日？
     > 脚本不认识数字，所以它不知道你实际几张票，一开始都视为0票。脚本和游戏一样每10分钟给你加一张票。  
       但是如果它发现票满了（10票特征明显，做了图像识别），那就会纠正数据，纠正成10张票。纠正过数据后，就能跟游戏票数保持同步了。
